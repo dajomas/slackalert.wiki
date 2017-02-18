@@ -6,7 +6,7 @@ The slackalert add-on is a custom alert to generate Slack messages.
 
 If the Trigger setting is set to Once, all result events are combined into a single Slack message. If the Trigger setting is set to For each result, then each result will get its own Slack message.
 
-When using the Trigger setting Once, consider using the slackalert macro system.
+When using the Trigger setting Once, consider using the slackalert [[macro system]].
 
 When you install the add-on, you can run the setup to configure default values for new alerts.
 
