@@ -1,5 +1,7 @@
 Welcome to the slackalert wiki!
 
+slackalert is a custom alert add-on for [Splunk](www.splunk.com)
+
 Before this alert can be used, you have to enable incoming webhooks in Slack for the community that is going to receive the alert messages. Look at https://api.slack.com/incoming-webhooks for details on incoming webhooks for Slack
 
 The slackalert add-on is a custom alert to generate Slack messages.
