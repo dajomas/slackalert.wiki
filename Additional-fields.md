@@ -1,4 +1,5 @@
 Any fields from the search results can be referenced in the alert message. In addition, you can add fields to the message in a table like style: a header on the left and the field value on the right. In fact, you can add any value you like here. Be that a fixed value, a result value via the [[macro system]] or Splunk token system or any other [Splunk token value](http://docs.splunk.com/Documentation/Splunk/latest/Alert/EmailNotificationTokens). Simply put it in a JSON structure. Put the header value as field name and the contents as the value:
+
 `{
     'Header 1': 'fixed value',
     'Header 2': '$name$',
